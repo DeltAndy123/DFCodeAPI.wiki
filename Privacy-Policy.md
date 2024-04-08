@@ -1,0 +1,1 @@
+This API does not store or log any information. No cookies or data is stored at all.
